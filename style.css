@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+
+.header p, h2 {
+    margin-top: 1rem;
+}
+
+section p, ul li {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.border {
+    border-top: 2px solid #2E7D32;;
+    width: 70%;
+    margin-bottom: 1rem;
+}
+
+.header p, h2 {
+    color: #2E7D32;;
+}
+
+.links ul li {
+    list-style: none;
+}
+
+.links ul li a {
+    text-decoration: none;
+}
